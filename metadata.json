@@ -1,0 +1,6 @@
+{
+  "name": "Fembos Global Services",
+  "description": "Premium corporate portal for Fembos Global Services, a diversified multinational consortium leading in Mining, Oil & Gas, International Trade, Hospitality, Workforce Solutions, and Global Business Services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
