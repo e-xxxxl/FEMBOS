@@ -45,7 +45,7 @@ export default function HomeView({ onNavigate, onSelectService }: HomeViewProps)
               <RevealAnimation variant="fade-right">
                 <div className="relative aspect-[4/5] w-full max-w-md bg-gray-100 border border-gray-100 overflow-hidden shadow-2xl">
                   <img 
-                    src="https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783346654/fembosss_fffkbg.jpg" 
+                    src="https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783434844/ant-rozetsky-SLIFI67jv5k-unsplash_girvgz.jpg" 
                     alt="Corporate briefing"
                     className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-out"
                   />
