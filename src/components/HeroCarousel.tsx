@@ -62,7 +62,7 @@ export default function HeroCarousel({ onNavigate }: HeroCarouselProps) {
             style={{ backgroundImage: `url(${slide.image})` }}
           />
           {/* High-Contrast Corporate Dark Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/90 via-brand-dark/70 to-transparent md:bg-brand-dark/65" />
+          <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/60 via-brand-dark/50 to-transparent md:bg-brand-dark/65" />
         </motion.div>
       </AnimatePresence>
 

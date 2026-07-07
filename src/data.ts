@@ -6,7 +6,7 @@ export const HERO_SLIDES: Slide[] = [
     title: "Reliable Sourcing. Global Export Standards.",
     subtitle: "FEMBOS GLOBAL SERVICES LIMITED",
     description: "A premier Nigerian enterprise leading with integrity and professional scale in solid minerals, agricultural exports, oil & gas marketing, and corporate procurement.",
-    image: "https://images.unsplash.com/photo-1542060748-10c28b629f6f?auto=format&fit=crop&w=1920&q=85",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783420969/chuttersnap-9cCeS9Sg6nU-unsplash_f81w5y.jpg",
     primaryCtaText: "Explore Services",
     secondaryCtaText: "Get in Touch",
     link: "services"
@@ -16,7 +16,7 @@ export const HERO_SLIDES: Slide[] = [
     title: "Sourcing & Sifting Solid Minerals.",
     subtitle: "SOLID MINERALS & MINING",
     description: "Partnering with licensed local mining concessions to source, assay, and export high-grade minerals such as Coal, Lithium Ore, Lead-Zinc, and Iron Ore.",
-    image: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=1920&q=85",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783421505/albert-hyseni-Sy_8KuxLwBI-unsplash_dkbdl1.jpg",
     primaryCtaText: "Minerals Portfolio",
     secondaryCtaText: "Contact Trading Desk",
     link: "services"
@@ -36,7 +36,7 @@ export const HERO_SLIDES: Slide[] = [
     title: "Downstream Energy Distribution.",
     subtitle: "OIL & GAS DOWNSTREAM",
     description: "Marketing and wholesale distribution of refined petroleum products (AGO/Diesel, PMS, DPK, and industrial lubricants) to factories and commercial outlets.",
-    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1920&q=85",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783421379/chris-leboutillier-TUJud0AWAPI-unsplash_rbzrtr.jpg",
     primaryCtaText: "Energy Products",
     secondaryCtaText: "Speak with Sales",
     link: "services"
@@ -46,7 +46,7 @@ export const HERO_SLIDES: Slide[] = [
 export const STATISTICS: Stat[] = [
   {
     id: 1,
-    value: 12,
+    value: 3,
     suffix: "+",
     label: "Years of Integrity",
     description: "A proven track record of reliable service delivery and professional compliance."
@@ -67,7 +67,7 @@ export const STATISTICS: Stat[] = [
   },
   {
     id: 4,
-    value: 80,
+    value: 10,
     suffix: "+",
     label: "Corporate Clients",
     description: "Serving leading manufacturing plants, refineries, and international buyers."
@@ -81,7 +81,7 @@ export const SERVICES: Service[] = [
     iconName: "Pickaxe",
     description: "Sourcing, processing, and exporting solid minerals such as Coal, Lithium, Lead-Zinc, and Iron Ore from certified local mines.",
     longDescription: "Our Mining Division is dedicated to bridging the gap between local extraction concessions and international buyers. We specialize in sourcing, grading, processing, and executing the cross-border logistical export of vital solid minerals. Fembos Global Services partners with licensed mining cooperatives in Nigeria, ensuring strict adherence to environmental regulations and mineral assay standards. We guarantee consistent quality grades by implementing strict testing protocols before shipment.",
-    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783421505/albert-hyseni-Sy_8KuxLwBI-unsplash_dkbdl1.jpg",
     features: [
       "Coal and Charcoal bulk sourcing",
       "Assay and mineral composition testing",
@@ -111,7 +111,7 @@ export const SERVICES: Service[] = [
     iconName: "Droplet",
     description: "Wholesale distribution, logistics, and supply of refined petroleum products to factories and transport fleets.",
     longDescription: "Our Energy Division serves as a reliable fuel and logistics partner. We market and supply essential refined petroleum products, specializing in Automotive Gas Oil (AGO/Diesel), Premium Motor Spirit (PMS/Petrol), Dual Purpose Kerosene (DPK), and premium industrial lubricants. We cater directly to manufacturing plants, heavy machinery operations, and transport fleets, ensuring on-time delivery to prevent industrial downtime.",
-    image: "https://images.unsplash.com/photo-1542060748-10c28b629f6f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783421379/chris-leboutillier-TUJud0AWAPI-unsplash_rbzrtr.jpg",
     features: [
       "Automotive Gas Oil (AGO/Diesel) supply",
       "Premium Motor Spirit (PMS) marketing",
@@ -141,7 +141,7 @@ export const SERVICES: Service[] = [
     iconName: "Briefcase",
     description: "Sourcing and procuring industrial spares, building materials, corporate office setups, and government contract delivery.",
     longDescription: "As a diversified service partner, we specialize in high-efficiency procurement and supply chains. We work as general merchants and contractors, sourcing high-spec industrial machinery, premium building materials, office equipment, and safety gear. Our deep relations with international manufacturers allow us to fulfill public and private sector contracts with speed and budget precision.",
-    image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783422265/cytonn-photography-vWchRczcQwM-unsplash_sxy2bn.jpg",
     features: [
       "Industrial parts and equipment sourcing",
       "Corporate supplies and technology integration",
@@ -156,7 +156,7 @@ export const SERVICES: Service[] = [
     iconName: "Truck",
     description: "Customs clearance, port forwarding, and heavy transport of minerals, commodities, and industrial goods.",
     longDescription: "Logistics is the lifeline of our commodity and trading divisions. We manage a robust logistics and heavy-duty haulage fleet to transport raw minerals and agricultural goods from fields and sites directly to sea terminals. Fembos also provides customs clearance and port forwarding services at major maritime hubs, ensuring paperwork is flawless.",
-    image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783422346/frank-mckenna-tjX_sniNzgQ-unsplash_owwqsh.jpg",
     features: [
       "Heavy-duty mineral and commodity haulage",
       "Customs clearing and export documentation",
@@ -172,7 +172,7 @@ export const INDUSTRIES: Industry[] = [
     id: "mining-sector",
     title: "Solid Minerals & Mining",
     description: "Overseeing mine production corridors, ore grading, bulk sourcing, and international export logistics.",
-    image: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=800&q=80",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783421505/albert-hyseni-Sy_8KuxLwBI-unsplash_dkbdl1.jpg",
     highlights: ["Lithium & Lead Ore", "Coal Sourcing", "Rigorous Assaying"]
   },
   {
@@ -186,12 +186,12 @@ export const INDUSTRIES: Industry[] = [
     id: "energy",
     title: "Oil & Gas Downstream",
     description: "Bulk distribution of refined products to support power stations, factories, and commercial fleets.",
-    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+    image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783421379/chris-leboutillier-TUJud0AWAPI-unsplash_rbzrtr.jpg",
     highlights: ["Automotive Gas Oil", "PMS Fuel Marketing", "Haulage Fleet"]
   },
   {
     id: "realestate-sector",
-    title: "Abuja Real Estate",
+    title: " Real Estate",
     description: "Executing modern commercial and residential structures, facility management, and executive leases.",
     image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
     highlights: ["Property Development", "Corporate Suites", "Facility Management"]

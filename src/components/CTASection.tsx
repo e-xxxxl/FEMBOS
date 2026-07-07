@@ -60,9 +60,9 @@ export default function CTASection({ onNavigate }: CTASectionProps) {
                 </span>
                 
                 <div className="flex flex-col sm:flex-row justify-center sm:justify-start gap-4 text-sm font-bold">
-                  <a href="tel:07932880794" className="flex items-center gap-2 text-white hover:text-brand-dark transition-colors duration-300 justify-center">
+                  <a href="tel:+2348033933258" className="flex items-center gap-2 text-white hover:text-brand-dark transition-colors duration-300 justify-center">
                     <LucideIcon name="Phone" className="w-4 h-4" />
-                    +44 (0) 7932 880 794
+                    +234 80 3393 3258
                   </a>
                   <a href="mailto:info@fembosglobalservices.com" className="flex items-center gap-2 text-white hover:text-brand-dark transition-colors duration-300 justify-center">
                     <LucideIcon name="Mail" className="w-4 h-4" />

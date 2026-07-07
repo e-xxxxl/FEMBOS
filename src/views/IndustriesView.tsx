@@ -24,7 +24,7 @@ export default function IndustriesView({ onNavigate }: IndustriesViewProps) {
         "Quality certification and anti-contamination guarantees."
       ],
       icon: "Droplet",
-      image: "https://images.unsplash.com/photo-1542060748-10c28b629f6f?auto=format&fit=crop&w=600&q=80"
+      image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783423217/matthew-henry-yETqkLnhsUI-unsplash_pmpjt7.jpg"
     },
     {
       id: "mining-matrix",
@@ -36,7 +36,7 @@ export default function IndustriesView({ onNavigate }: IndustriesViewProps) {
         "Eco-restoration of excavation landscapes."
       ],
       icon: "Pickaxe",
-      image: "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=600&q=80"
+      image: "https://res.cloudinary.com/dhkzg2gfk/image/upload/v1783421505/albert-hyseni-Sy_8KuxLwBI-unsplash_dkbdl1.jpg"
     },
     {
       id: "logistics-matrix",

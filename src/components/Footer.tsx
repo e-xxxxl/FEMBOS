@@ -80,12 +80,12 @@ export default function Footer({ onNavigate }: FooterProps) {
             </h4>
             <nav className="flex flex-col gap-3.5">
               {[
-                { id: 'home', label: 'Home Portal' },
-                { id: 'about', label: 'About Consortium' },
+                { id: 'home', label: 'Home' },
+                { id: 'about', label: 'About Us' },
                 { id: 'services', label: 'Core Services' },
                 { id: 'industries', label: 'Our Industries' },
                 { id: 'approach', label: 'Operational Philosophy' },
-                { id: 'contact', label: 'Contact Registry' }
+                { id: 'contact', label: 'Contact Us' }
               ].map((link) => (
                 <button
                   key={link.id}
