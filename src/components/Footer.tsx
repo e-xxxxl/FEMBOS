@@ -109,7 +109,7 @@ export default function Footer({ onNavigate }: FooterProps) {
                 <LucideIcon name="MapPin" className="w-5 h-5 text-primary-red shrink-0 mt-0.5" />
                 <div>
                   <span className="font-bold text-gray-200 block mb-1">Corporate Headquarters</span>
-                  SUITE B8, HALIMA PLAZA, PLOT 1495,<br />
+                 Suite B8, SC I, HALIMA PLAZA, PLOT 1495,<br />
                   BALANGA STREET, AREA 11, Garki,<br />
                   Abuja FCT, Nigeria
                 </div>
@@ -144,9 +144,9 @@ export default function Footer({ onNavigate }: FooterProps) {
                 <LucideIcon name="Phone" className="w-5 h-5 text-primary-red shrink-0 mt-0.5" />
                 <div>
                   <span className="font-bold text-gray-200 block mb-1">Direct Lines</span>
-                  {/* <a href="tel:07932880794" className="hover:text-white transition-colors block">
-                    +44 (0) 7932 880 794
-                  </a> */}
+                  <a href="tel:+2349163636033" className="hover:text-white transition-colors block">
+                    +234 916 363 6033
+                  </a>
                 </div>
               </div>
             </div>

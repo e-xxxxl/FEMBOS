@@ -193,9 +193,9 @@ export default function Navbar({ currentPage, onNavigate }: NavbarProps) {
             {/* Quick Contacts Footer */}
             <div className="flex flex-col gap-6 border-t border-white/10 pt-8">
               <div className="flex flex-col gap-3 text-xs text-gray-400">
-                <a href="tel:+2348033933258" className="flex items-center gap-3 hover:text-white transition-colors">
+                <a href="tel:+2349163636033" className="flex items-center gap-3 hover:text-white transition-colors">
                   <LucideIcon name="Phone" className="w-4 h-4 text-primary-red" />
-                  +234 80 3393 3258
+                   +234 916 363 6033
                 </a>
                 <a href="mailto:info@fembosglobalservices.com" className="flex items-center gap-3 hover:text-white transition-colors">
                   <LucideIcon name="Mail" className="w-4 h-4 text-primary-red" />

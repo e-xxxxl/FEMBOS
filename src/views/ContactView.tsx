@@ -10,42 +10,68 @@ interface ContactViewProps {
   onNavigate: (page: PageId) => void;
 }
 
-export default function ContactView({ onNavigate }: ContactViewProps) {
-  const [formData, setFormData] = useState({
-    fullName: "",
-    company: "",
-    email: "",
-    phone: "",
-    sector: "mining",
-    message: ""
-  });
+// Points at the standalone contact API (see /fembos-server/index.js). Set
+// NEXT_PUBLIC_CONTACT_API_URL (or VITE_CONTACT_API_URL, depending on your
+// bundler) in .env for staging/production deployments.
+const CONTACT_API_URL = 'https://fembos-server.onrender.com/api/contact';
 
+const SECTORS = [
+  { value: 'mining', label: 'Mining & Solid Mineral Resources' },
+  { value: 'oil-gas', label: 'Oil & Gas Downstream Bunkering' },
+  { value: 'trade', label: 'International Maritime & Commerce Brokerage' },
+  { value: 'hospitality', label: 'Hospitality Property Investment' },
+  { value: 'workforce', label: 'Workforce & Strategic Staffing Placements' },
+  { value: 'services', label: 'Global Advisory & Shared Services' }
+];
+
+const INITIAL_FORM = {
+  fullName: '',
+  company: '',
+  email: '',
+  phone: '',
+  sector: 'mining',
+  message: ''
+};
+
+export default function ContactView({ onNavigate }: ContactViewProps) {
+  const [formData, setFormData] = useState(INITIAL_FORM);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
+  const [errorMsg, setErrorMsg] = useState('');
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setErrorMsg('');
     setIsSubmitting(true);
 
-    // Simulate elite secure pipeline validation
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setSubmitStatus('success');
-      // Clear forms
-      setFormData({
-        fullName: "",
-        company: "",
-        email: "",
-        phone: "",
-        sector: "mining",
-        message: ""
+    try {
+      const response = await fetch(CONTACT_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData)
       });
-    }, 1800);
+
+      const result = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        throw new Error(result?.error || 'Something went wrong. Please try again.');
+      }
+
+      setSubmitStatus('success');
+      setFormData(INITIAL_FORM);
+    } catch (err) {
+      setErrorMsg(
+        err instanceof Error ? err.message : 'We could not transmit your briefing. Please try again.'
+      );
+      setSubmitStatus('error');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -108,6 +134,18 @@ export default function ContactView({ onNavigate }: ContactViewProps) {
                     className="flex flex-col gap-6"
                     id="partner-intake-form"
                   >
+
+                    {submitStatus === 'error' && (
+                      <div
+                        className="border border-red-600/30 bg-red-600/5 px-4 py-3 flex items-start gap-3"
+                        id="contact-error-banner"
+                      >
+                        <LucideIcon name="AlertTriangle" className="w-4 h-4 text-red-600 shrink-0 mt-0.5" />
+                        <p className="text-[11px] text-red-700 font-light leading-relaxed">
+                          {errorMsg}
+                        </p>
+                      </div>
+                    )}
                     
                     {/* Double input row */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -186,12 +224,9 @@ export default function ContactView({ onNavigate }: ContactViewProps) {
                         onChange={handleInputChange}
                         className="w-full bg-white border border-gray-200 focus:border-primary-red px-4 py-3 text-xs focus:outline-none transition-colors"
                       >
-                        <option value="mining">Mining & Solid Mineral Resources</option>
-                        <option value="oil-gas">Oil & Gas Downstream Bunkering</option>
-                        <option value="trade">International Maritime & Commerce Brokerage</option>
-                        <option value="hospitality">Hospitality Property Investment</option>
-                        <option value="workforce">Workforce & Strategic Staffing Placements</option>
-                        <option value="services">Global Advisory & Shared Services</option>
+                        {SECTORS.map((s) => (
+                          <option key={s.value} value={s.value}>{s.label}</option>
+                        ))}
                       </select>
                     </div>
 
@@ -248,7 +283,7 @@ export default function ContactView({ onNavigate }: ContactViewProps) {
                     <LucideIcon name="MapPin" className="w-5 h-5 text-primary-red shrink-0 mt-0.5" />
                     <div>
                       <span className="font-bold text-white uppercase block tracking-wider text-[10px] mb-1">HQ Address</span>
-                      SUITE B8, HALIMA PLAZA, PLOT 1495,<br />
+                      Suite B8, SC I, HALIMA PLAZA, PLOT 1495,<br />
                       BALANGA STREET, AREA 11, Garki,<br />
                       Abuja FCT, Nigeria
                     </div>
